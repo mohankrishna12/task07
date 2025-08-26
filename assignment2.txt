@@ -1,0 +1,1 @@
+A Python variable is a name that stores data, allowing the value to be used and changed during program execution. Variables are created by simply assigning a value using the = operator, with no need to declare the type
